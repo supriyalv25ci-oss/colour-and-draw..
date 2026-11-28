@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Drawing and colouring books. Preview every page and contact us to order.">
+  <title>Colour&Draw | Drawing and Colouring Books</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="logo" href="#home">Colour<span>&</span>Draw</a>
+  <nav>
+    <a href="#books">Preview Books</a>
+    <a href="#about">About</a>
+    <a class="nav-buy" href="#contact">Buy Now</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <p class="eyebrow">DRAW • COLOUR • CREATE</p>
+    <h1>Big ideas start with a <span>little colour.</span></h1>
+    <p class="intro">
+      Explore two drawing and colouring books.
+      Flip through every page before you decide.
+    </p>
+
+    <div class="hero-actions">
+      <a class="button button-yellow" href="#books">Look Inside Both Books</a>
+      <a class="button button-green whatsapp-link" href="#" target="_blank">Buy Now on WhatsApp</a>
+    </div>
+
+    <p class="small-note">20 Pages Across Two Books</p>
+  </div>
+
+  <div class="hero-art">
+    <div class="art-card card-one"><span>✏️</span><b>Imagine</b></div>
+    <div class="art-card card-two"><span>🎨</span><b>Create</b></div>
+    <div class="art-card card-three"><span>🌈</span><b>Colour</b></div>
+    <div class="art-spark">✦</div>
+  </div>
+</section>
+
+<section class="about section" id="about">
+  <p class="eyebrow">MADE FOR LITTLE ARTISTS</p>
+  <h2>A Fun Space to Draw and Colour</h2>
+  <p>
+    Browse both books below. Use the PDF viewer to move
+    through the pages, zoom in, or open a complete book.
+  </p>
+</section>
+
+<section class="books section" id="books">
+
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">THE COLLECTION</p>
+      <h2>Look Inside</h2>
+    </div>
+    <span class="page-count">2 Books · 20 Pages</span>
+  </div>
+
+  <div class="book-tabs">
+    <button class="tab active" data-book="0">
+      Book 1: Product Manish
+    </button>
+
+    <button class="tab" data-book="1">
+      Book 2: Product Manish 2
+    </button>
+  </div>
+
+  <article class="viewer-panel">
+
+    <div class="viewer-top">
+      <div>
+        <h3 id="current-book-title">Book 1: Product Manish</h3>
+        <p id="current-book-description">
+          Preview all 10 pages of this book.
+        </p>
+      </div>
+
+      <a class="button button-outline pdf-open"
+         href="product%20manish.pdf"
+         target="_blank">
+         Open Full PDF ↗
+      </a>
+    </div>
+
+    <div class="pdf-frame-wrap">
+      <iframe
+        id="pdf-viewer"
+        title="Book PDF Preview"
+        src="product%20manish.pdf#toolbar=1&navpanes=1&view=FitH">
+      </iframe>
+    </div>
+
+    <p class="viewer-help">
+      Use the PDF toolbar to change pages and zoom.
+      On mobile, tap Open Full PDF if the preview does not appear.
+    </p>
+
+  </article>
+</section>
+
+<section class="contact section" id="contact">
+  <div>
+    <p class="eyebrow">WANT TO ORDER?</p>
+    <h2>Bring Home Some Creativity.</h2>
+    <p>
+      Interested in either book?
+      Contact us on WhatsApp to place an order.
+    </p>
+  </div>
+
+  <a class="button button-green whatsapp-link"
+     href="#" target="_blank">
+     Contact Us on WhatsApp
+  </a>
+</section>
+
+</main>
+
+<footer>
+  <a class="logo" href="#home">Colour<span>&</span>Draw</a>
+  <p>Drawing and Colouring Books · Made for Creative Moments</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
